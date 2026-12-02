@@ -581,6 +581,14 @@ p {
 .about-label h2 {
   font-size: clamp(2.1rem, 3.3vw, 3.2rem);
 }
+.about-portrait {
+  display: block;
+  width: 208px;
+  height: auto;
+  margin-top: 24px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
 .about-copy > p:first-child {
   margin-top: 0;
 }
@@ -1009,8 +1017,15 @@ footer a:hover {
     gap: 32px;
     padding-block: 54px;
   }
-  .about-label .eyebrow {
-    margin: 0;
+  .about-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .about-portrait {
+    width: clamp(88px, 24vw, 120px);
+    margin-top: 0;
   }
   .about-copy > p {
     font-size: 1rem;
