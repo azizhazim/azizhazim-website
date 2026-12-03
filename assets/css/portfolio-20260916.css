@@ -350,6 +350,10 @@ p {
   background: #252c45;
   border-color: #414b69;
 }
+.pickleball-visual {
+  background: #20392f;
+  border-color: #405b4f;
+}
 .screenshot-shell {
   border: 1px solid #4b5567;
   border-radius: 8px;

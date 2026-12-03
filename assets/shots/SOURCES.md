@@ -8,11 +8,13 @@ time, including illustrative product previews on the source pages.
 | ---------------------- | -------------------------------- | ------------------ |
 | apex-20260916.webp      | https://apexvision.ai/            | September 16, 2026 |
 | dealflip-20260927.webp  | https://dealflip.ai/              | September 27, 2026 |
+| pickleball-20261202.webp | https://pickleballgearco.com/    | December 2, 2026   |
 | hazim-20260916.webp     | https://www.hazimautoservice.com/ | September 16, 2026 |
 
 The Chrome rating and rating count in the portfolio were checked against
 https://chromewebstore.google.com/detail/ai-homework-helper-apex-v/ncaknkaehhieldhnmimbjnfgneaiijbd
-on September 16, 2026. The page labels them as Chrome Web Store ratings and dates
+on December 2, 2026. The listing displayed 5.0 out of 5 from 2.2K ratings.
+The page labels them as Chrome Web Store ratings and dates
 the snapshot; they are not an average across app stores or a consolidated user count.
 
 The Texas State project is described as a team capstone, based on
