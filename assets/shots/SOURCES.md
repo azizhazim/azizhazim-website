@@ -19,4 +19,7 @@ the snapshot; they are not an average across app stores or a consolidated user c
 
 The Texas State project is described as a team capstone, based on
 https://www.mccoy.txst.edu/news/archive/2025/2025-06-25-wilco-capstone-ai-tools.html.
+The linked card uses the feature’s lead image, the Williamson County District
+Attorney’s Office seal, as published by the McCoy College of Business.
+[Original image](https://docs.gato.txst.edu/736694/w/2000/gqFPWCj0qs0X/2025-06-30-wilco-ai-tools.jpg)
 It does not imply current production deployment by the county.
