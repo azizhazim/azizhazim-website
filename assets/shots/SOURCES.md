@@ -6,8 +6,8 @@ time, including illustrative product previews on the source pages.
 
 | File                   | Source                           | Captured           |
 | ---------------------- | -------------------------------- | ------------------ |
-| apex-20261202.webp      | https://apexvision.ai/            | December 2, 2026   |
-| dealflip-20261202.webp  | https://dealflip.ai/              | December 2, 2026   |
+| apex-dark-20261202.webp | https://apexvision.ai/            | December 2, 2026   |
+| dealflip-dark-20261202.webp | https://dealflip.ai/          | December 2, 2026   |
 | pickleball-20261202.webp | https://pickleballgearco.com/    | December 2, 2026   |
 | hazim-20260916.webp     | https://www.hazimautoservice.com/ | September 16, 2026 |
 
