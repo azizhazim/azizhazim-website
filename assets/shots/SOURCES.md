@@ -5,7 +5,7 @@ The current website screenshots were captured in Chrome on December 11, 2026 and
 | File | Website | Dimensions |
 | --- | --- | --- |
 | apex-dark-20261211.webp | https://apexvision.ai/ | 1440 × 1000 |
-| dealflip-dark-20261211.webp | https://dealflip.ai/ | 1440 × 1000 |
+| dealflip-light-20261211.webp | https://dealflip.ai/ | 1280 × 889 |
 | pickleball-20261211.webp | https://pickleballgearco.com/ | 1810 × 1010 |
 | paddle-finder-20261211.webp | https://pickleballgearco.com/pages/paddle-finder | 1580 × 1000 |
 | video-paddle-finder-20261211.webp | https://pickleballgearco.com/pages/video-paddle-finder | 1580 × 1000 |
