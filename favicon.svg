@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#101113"/><text x="63" y="337" font-family="Arial,Helvetica,sans-serif" font-size="286" font-weight="600" letter-spacing="-28" fill="#f2f3f5">ah</text><circle cx="421" cy="320" r="22" fill="#8daeff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" rx="17" fill="#151513"/><g transform="translate(8 23)" color="#faf8f1"><svg width="64" height="34"  aria-hidden="true" viewBox="0 0 68 36" fill="currentColor">
+  <path fill-rule="evenodd" d="M0 34 19 2h11l1.8 32H22l-.12-5.7h-8.6L10 34Zm17-13h5l-.2-9.3Z"/>
+  <path d="M39 2h9l-3.3 12h9L57 2h9l-8.6 32h-9l3.4-12.2h-9L39.5 34h-9Z"/>
+  <circle cx="64" cy="30" r="4" fill="#ff5024"/>
+</svg></g></svg>
