@@ -349,9 +349,6 @@ h2 span {
   height: 100%;
   overflow: hidden;
 }
-.photo {
-  filter: grayscale(1) contrast(1.06);
-}
 .reticles {
   opacity: 0.72;
 }
