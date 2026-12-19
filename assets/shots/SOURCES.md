@@ -1,6 +1,6 @@
 # Portfolio images
 
-The current website screenshots were captured in Chrome on December 11, 2026 and encoded as WebP. The product examples belong to the source websites. The phone screens shown alongside Apex and DealFlipAI are separate captures of the native apps.
+The website screenshots were captured in Chrome on December 11 and 19, 2026 and encoded as WebP. Each filename includes the capture date. The product examples belong to the source websites. The phone screens shown alongside Apex and DealFlipAI are separate captures of the native apps.
 
 | File | Website | Dimensions |
 | --- | --- | --- |
@@ -9,7 +9,9 @@ The current website screenshots were captured in Chrome on December 11, 2026 and
 | pickleball-20261211.webp | https://pickleballgearco.com/ | 1810 × 1010 |
 | paddle-finder-20261211.webp | https://pickleballgearco.com/pages/paddle-finder | 1580 × 1000 |
 | video-paddle-finder-20261211.webp | https://pickleballgearco.com/pages/video-paddle-finder | 1580 × 1000 |
-| hazim-20261211.webp | https://www.hazimautoservice.com/ | 1511 × 889 |
+| aa-detailing-20261219.webp | https://anaautodetailing.com/ | 1242 × 600 |
+| auravoom-20261219.webp | https://www.auravoom.com/ | 1242 × 600 |
+| hazim-20261219.webp | https://www.hazimautoservice.com/ | 1242 × 600 |
 
 The Apex homepage displayed 5.0 from 2.3K Chrome Web Store ratings at capture time. The project card links to the Chrome listing and dates this figure. It refers only to Chrome ratings.
 
