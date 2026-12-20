@@ -11,7 +11,7 @@ The website screenshots were captured in Chrome on December 11 and 19, 2026 and 
 | video-paddle-finder-20261211.webp | https://pickleballgearco.com/pages/video-paddle-finder | 1580 × 1000 |
 | aa-detailing-20261219.webp | https://anaautodetailing.com/ | 1242 × 600 |
 | auravoom-20261219.webp | https://www.auravoom.com/ | 1242 × 600 |
-| hazim-20261219.webp | https://www.hazimautoservice.com/ | 1242 × 600 |
+| hazim-red-20261219.webp | https://www.hazimautoservice.com/ | 1242 × 600 |
 
 The Apex homepage displayed 5.0 from 2.3K Chrome Web Store ratings at capture time. The project card links to the Chrome listing and dates this figure. It refers only to Chrome ratings.
 
