@@ -51,12 +51,12 @@
   const layers = Array.from(stack.querySelectorAll(".window"));
   const count = showcase.querySelector(".deck-caption .label");
   const link = showcase.querySelector(".deck-caption a");
-  const positions = ["front", "rear", "reserve"];
+  const positions = ["front", "rear"];
   let active = 0;
   function cycle(delta) {
     active = (active + delta + layers.length) % layers.length;
     layers.forEach((item, i) => {
-      const position = positions[(i - active + layers.length) % layers.length];
+      const position = positions[(i - active + layers.length) % layers.length] ?? "reserve";
       item.className = "window " + position;
     });
     const project = layers[active].dataset;

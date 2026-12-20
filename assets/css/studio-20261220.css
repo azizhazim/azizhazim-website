@@ -170,6 +170,17 @@ h1::first-letter {
 .website-grid {
   margin-bottom: 0;
 }
+@media (min-width: 821px) {
+  .website-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .website-grid article {
+    grid-column: span 2;
+  }
+  .website-grid article:nth-child(-n + 2) {
+    grid-column: span 3;
+  }
+}
 .website-grid .inline-link:focus-visible:after {
   outline: 2px solid var(--orange);
   outline-offset: 6px;
@@ -190,6 +201,28 @@ h1::first-letter {
 }
 .hazim-red {
   --mat: #ed9675;
+}
+.detail.apex {
+  --mat: #acbdf8;
+}
+.detail.dealflip {
+  --mat: #ffb48c;
+}
+.window[data-project="DealFlipAI"] img,
+.detail.dealflip img,
+.window[data-project="Apex Vision AI"] img,
+.detail.apex img {
+  aspect-ratio: 1440 / 780;
+  object-fit: cover;
+  object-position: top;
+}
+.window.rear[data-project="DealFlipAI"],
+.window.rear[data-project="Apex Vision AI"] {
+  --y: 4%;
+}
+.window.front[data-project="DealFlipAI"],
+.window.front[data-project="Apex Vision AI"] {
+  --y: 70%;
 }
 .auravoom {
   --mat: #dccdb4;
