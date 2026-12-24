@@ -21,3 +21,8 @@ The linked card uses the feature’s lead image, the Williamson County District
 Attorney’s Office seal, as published by the McCoy College of Business.
 [Original image](https://docs.gato.txst.edu/736694/w/2000/gqFPWCj0qs0X/2025-06-30-wilco-ai-tools.jpg)
 It does not imply current production deployment by the county.
+
+## December 23, 2026
+
+- Files ending in `20261223` are captures of the public sites: apexvision.ai, dealflip.ai, pickleballgearco.com, anaautodetailing.com, auravoom.com and hazimautoservice.com. The `tall` files join two or three screens of one homepage. The `wide` files show the first screen.
+- `work/apex-phone-20261223.webp` is the camera scanner screen shown on apexvision.ai. `work/dealflip-deal-20261223.webp` is the Deal Details screen from the DealFlipAI App Store listing.
