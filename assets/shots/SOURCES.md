@@ -26,3 +26,7 @@ It does not imply current production deployment by the county.
 
 - Files ending in `20261223` are captures of the public sites: apexvision.ai, dealflip.ai, pickleballgearco.com, anaautodetailing.com, auravoom.com and hazimautoservice.com. The `tall` files join two or three screens of one homepage. The `wide` files show the first screen.
 - `work/apex-phone-20261223.webp` is the camera scanner screen shown on apexvision.ai. `work/dealflip-deal-20261223.webp` is the Deal Details screen from the DealFlipAI App Store listing.
+
+## December 24, 2026
+
+- `pickleball-20261224`, `paddle-finder-20261224` and `video-paddle-finder-20261224` show the redesigned pickleballgearco.com and replace the December 23 captures on the homepage.
