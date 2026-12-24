@@ -1172,6 +1172,10 @@ h1 .period {
   object-fit: cover;
   border-radius: 14% / 6.5%;
 }
+/* The mobile site, shown next to the app on phones only */
+.phone.site {
+  display: none;
+}
 .screens {
   position: absolute;
   inset: 0;
@@ -1614,21 +1618,86 @@ h1 .period {
   .pickle h3 {
     font-size: clamp(34px, 9.6vw, 46px);
   }
+  /* Two phones side by side, the mobile site and the app, rising from the bottom of the card */
+  .apex {
+    margin-bottom: 0;
+  }
   .screens {
-    height: 336px;
-    margin-top: 28px;
+    --p: min((100vw - 94px) / 2, 230px);
+    --step: calc(var(--p) * 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 14px;
+    height: calc(var(--p) * 1.71 + 8px);
+    margin-top: 22px;
+    padding-top: 8px;
+    overflow: hidden;
+    overflow: clip;
   }
-  .apex .screens {
-    height: 420px;
+  .apex .screens,
+  .dealflip .screens {
+    border-radius: 0 0 20px 20px;
   }
-  .apex .window,
-  [data-theme="dark"] .apex .window {
-    left: 24px;
-    width: 610px;
+  .dealflip .screens {
+    height: calc(var(--p) * 1.35 + 8px);
   }
-  .apex .phone {
-    right: 22px;
-    bottom: -24px;
+  .screens .crop {
+    display: contents;
+  }
+  .screens .window {
+    display: none;
+  }
+  .apex .phone,
+  .dealflip .phone {
+    display: block;
+    position: relative;
+    inset: auto;
+    flex: none;
+    width: var(--p);
+    margin-top: var(--step);
+    /* Tight enough not to darken the phone beside it */
+    box-shadow:
+      inset 0 0 0 1px #6b6c70,
+      inset 0 0 0 2.5px #1d1d1f,
+      0 2px 6px rgba(var(--drop), 0.26),
+      0 14px 24px -12px rgba(var(--drop), 0.6);
+  }
+  .screens .phone.site {
+    margin-top: 0;
+  }
+  .site b {
+    position: absolute;
+    left: 3.4%;
+    top: 1.6%;
+    display: grid;
+    place-items: center;
+    width: 93.2%;
+    height: 7%;
+    border-radius: calc(var(--p) * 0.13) calc(var(--p) * 0.13) 0 0;
+    background: #fafaf7;
+    color: #55565c;
+    font:
+      500 calc(var(--p) * 0.058) / 1 Plex,
+      monospace;
+  }
+  .apex .site b {
+    background: #151617;
+    color: #b4b6bb;
+  }
+  .screens .site img {
+    top: 8.5%;
+    height: auto;
+    border-radius: 0;
+  }
+  .rating {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 4px;
+  }
+  .rating small {
+    grid-column: 2;
+    margin-left: 0;
   }
   .dealflip .feature-links {
     display: grid;
@@ -1637,26 +1706,6 @@ h1 .period {
   .dealflip .feature-links .btn {
     grid-column: 1 / -1;
     justify-self: start;
-  }
-  .screens .bar {
-    grid-template-columns: repeat(3, 8px) auto;
-    justify-content: start;
-  }
-  .screens .bar i {
-    height: 8px;
-  }
-  .screens .bar b {
-    margin-left: 8px;
-  }
-  .dealflip .window {
-    right: auto;
-    left: 24px;
-    width: 500px;
-  }
-  .dealflip .phone {
-    left: auto;
-    right: 22px;
-    --w: 150px;
   }
   .store-gallery {
     padding: 18px 16px 16px;
