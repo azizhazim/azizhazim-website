@@ -30,3 +30,7 @@ It does not imply current production deployment by the county.
 ## December 24, 2026
 
 - `pickleball-20261224`, `paddle-finder-20261224` and `video-paddle-finder-20261224` show the redesigned pickleballgearco.com and replace the December 23 captures on the homepage.
+
+## December 26, 2026
+
+- `apex-dark-20261226` shows the redesigned apexvision.ai homepage and replaces the December 23 capture on the homepage and Studio page.
